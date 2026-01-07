@@ -50,7 +50,6 @@ Frontend (Next.js) → API Gateway → Lambda → AssumeRole → AWS Services
 inventory-dashboard/
 ├── backend/          # Lambda backend (Python 3.12)
 ├── frontend/         # Next.js frontend (TypeScript + Material UI)
-└── frontend-react/   # ⚠️ LEGACY - Old React app (can be removed)
 ```
 
 **Note**: The `frontend-react/` folder is the old basic React implementation. Use `frontend/` instead.
